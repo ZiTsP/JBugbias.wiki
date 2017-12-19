@@ -1,4 +1,4 @@
-# How to use Bugbias-EP (JBugbias-EclipsePlugin)
+# JBugbias-EclipsePlugin
 
 ## Index
 
